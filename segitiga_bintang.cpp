@@ -4,7 +4,8 @@ using namespace std;
 int main() {
     int n;
     char x;
-   cin>> n >> x;
+  
+    cin>> n >> x;
 
     for (int i = 1; i <= n; i++) {
         
